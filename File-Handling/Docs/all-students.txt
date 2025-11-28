@@ -1,0 +1,4 @@
+Name:ass
+Surname:sdsd
+Lectures:[kimya fizik]
+

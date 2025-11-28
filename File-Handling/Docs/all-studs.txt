@@ -1,0 +1,8 @@
+Name:rustem
+Surname:cebrayilov
+Lectures:[kimya ]
+
+Name:ham
+Surname:ba
+Lectures:[s sd f g]
+
