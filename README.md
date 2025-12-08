@@ -32,8 +32,7 @@ Daha sonra dəyişənlər, `const`, `var`, `:=`, `int/string/bool/float32` kimi 
 
 Ardınca array-lər, slice-lar və map-larla işlədim: array-lərin sabit ölçülü olduğunu, slice-ların dinamik genişləndiyini, `append`, `len`, `cap` kimi funksionallıqları araşdırdım. Map-lardan istifadə edərək key-value strukturlarını, sürətli lookup əməliyyatlarını, algoritmik suallar və word counter lab tapşırığını icra etdim.
 
-Control structures-da isə `if-else`, `switch`, klassik və range-li for dövrlərini öyrəndim. Switch-in Go-da break tələb etməməsi və istifadəsini FizzBuzz tapşırığı ilə gücləndirdim. Hal-hazırda funksiyalar mövzusundayam və əvvəlki mövzuları tam şəkildə mənimsəmişəm. Bütün kodları GitHub reposundan əldə edə bilərsiniz.
-
+Control structures-da isə `if-else`, `switch`, klassik və range-li for dövrlərini öyrəndim. Switch-in Go-da break tələb etməməsi və istifadəsini FizzBuzz tapşırığı ilə gücləndirdim.
 ---
 
 ## **📅 1 December – 8 December**
@@ -43,5 +42,3 @@ Bu həftə Go-da funksiyalar və onların geri dönüş dəyərləri mövzusunu 
 Named return values anlayışını öyrəndim; burada geri qaytarılacaq dəyişənlər əvvəlcədən adlandırılır və return ifadəsi boş şəkildə istifadə edilir. Lab tapşırığı olaraq slice-dakı minimum və maksimum dəyərləri qaytaran funksiya yazdım.
 
 Həftənin davamında pointer-lərlə iş və struct mövzularını öyrəndim. `&` və `*` operatorları ilə referencing/dereferencing məntiqini başa düşdüm və öz custom struct-larımı yaratdım. Bu həftə həmçinin struct metodlarını öyrəndim — value receiver və pointer receiver fərqlərini praktiki şəkildə tətbiq etdim. Məsələn, Student struct-ı üçün `getAge()` (value receiver) və `setAge()` (pointer receiver) metodlarını yazdım. Struct-u pointer ilə funksiyaya ötürərək dəyişikliklərin yadda qalmasını təmin etdim.
-
-Hal-hazırda File I/O & Error Handling mövzusundayam və əvvəlki mövzuları tam şəkildə mənimsəmişəm. Bütün kodlar repositoriyada saxlanılır.
