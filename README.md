@@ -30,10 +30,10 @@ Bu həftə ərzində Go proqramlaşdırma dilinin əsas konseptlərini öyrəndi
 
 Daha sonra dəyişənlər, `const`, `var`, `:=`, `int/string/bool/float32` kimi əsas tipləri və typed vs inferred declaration fərqlərini öyrəndim. Kiçik kalkulyator tətbiqi ilə bu mövzunu praktikada tətbiq etdim.
 
-Ardınca array-lər, slice-lar və map-larla işlədim: array-lərin sabit ölçülü olduğunu, slice-ların dinamik genişləndiyini, `append`, `len`, `cap` kimi funksionallıqları araşdırdım. Map-lardan istifadə edərək key-value strukturlarını, sürətli lookup əməliyyatlarını, algoritmik suallar və word counter lab tapşırığını icra etdim.
+Ardınca array-lər, slice-lar və map-larla işlədim: array-lərin sabit ölçülü olduğunu, slice-ların dinamik genişləndiyini, `append`, `len`, `cap` kimi funksionallıqları araşdırdım. Map-lardan istifadə edərək key-value strukturlarını, sürətli lookup əməliyyatlarını, algoritmik suallar və word counter lab tapşırığını icra etdim. 
 
 Control structures-da isə `if-else`, `switch`, klassik və range-li for dövrlərini öyrəndim. Switch-in Go-da break tələb etməməsi və istifadəsini FizzBuzz tapşırığı ilə gücləndirdim.
----
+
 
 ## **📅 1 December – 8 December**
 
