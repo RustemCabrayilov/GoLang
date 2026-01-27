@@ -1,6 +1,8 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func main() {
 	// shorthand := operator (it infers the type from the assigned value and not globally just in the function)
@@ -34,5 +36,7 @@ func main() {
 	const result = pi + euler
 	var result2 float32 = pi - euler
 	const result3 = pi / euler
-	fmt.Printf("\nThree results are,%.2f,%.2f,%.2f", result3, result2, result)
+	fmt.Printf("\nThree results are,%.2f,%.2f,%.2f\n", result3, result2, result)
+	xor:=sub^mul
+	fmt.Println(xor)
 }

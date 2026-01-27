@@ -9,7 +9,7 @@ import (
 func main() {
 	data := []student.Student{}
 	path := "Docs/all-students.txt"
-	copyPath:="Docs/all-students-copy"
+	copyPath := "Docs/all-students-copy"
 main_loop:
 	for {
 		fmt.Println("Add-creating new student")
@@ -39,14 +39,14 @@ main_loop:
 			fileExists, _ := functions.FileExists(path)
 			fmt.Println(fileExists)
 		case "file-info":
-			size,time ,err := functions.FileStats(path)
-			if(err!=nil){
+			size, time, err := functions.FileStats(path)
+			if err != nil {
 				panic(err)
 			}
-			fmt.Printf("Size:%d \n Time:%s \n",size,time)
-		case"copy-file":
-			err:=functions.CopyFile(path,copyPath)
-			if(err!=nil){
+			fmt.Printf("Size:%d \n Time:%s \n", size, time)
+		case "copy-file":
+			err := functions.CopyFile(path, copyPath)
+			if err != nil {
 				panic(err)
 			}
 		}
