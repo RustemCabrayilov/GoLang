@@ -34,6 +34,7 @@ func CountCharacters(path string) int {
 	if err != nil {
 		panic(err)
 	}
+	defer file.Close()
 	scanner := bufio.NewScanner(file)
 	letters := []string{}
 	for scanner.Scan() {
@@ -43,7 +44,7 @@ func CountCharacters(path string) int {
 		fmt.Println(len(lineLetters))
 		letters = append(letters, lineLetters...)
 	}
-	defer file.Close()
+
 	return len(letters)
 }
 func DeleteFile(path string) error {

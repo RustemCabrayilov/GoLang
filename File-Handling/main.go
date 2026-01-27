@@ -9,12 +9,16 @@ import (
 func main() {
 	data := []student.Student{}
 	path := "Docs/all-students.txt"
+	copyPath:="Docs/all-students-copy"
 main_loop:
 	for {
 		fmt.Println("Add-creating new student")
 		fmt.Println("Save-saving students to file")
 		fmt.Println("Quit-to exit the process")
 		fmt.Println("Count-to count characters of the students file")
+		fmt.Println("Copy-file-to create copy of the students file")
+		fmt.Println("Exist-to check existence of the students file")
+		fmt.Println("File-info-to read file information of the students file")
 		fmt.Println("Delete-to remove the students file")
 		fmt.Println("Exist-to check whether the students file exist or not")
 		var action string
@@ -41,7 +45,7 @@ main_loop:
 			}
 			fmt.Printf("Size:%d \n Time:%s \n",size,time)
 		case"copy-file":
-			err:=functions.CopyFile(path,"Docs/all-students-copy")
+			err:=functions.CopyFile(path,copyPath)
 			if(err!=nil){
 				panic(err)
 			}

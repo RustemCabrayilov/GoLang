@@ -1,4 +1,4 @@
-Name:ass
-Surname:sdsd
-Lectures:[kimya fizik]
+Name:asa
+Surname:asa
+Lectures:[as]
 

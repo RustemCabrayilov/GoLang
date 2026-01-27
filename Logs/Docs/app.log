@@ -1,0 +1,8 @@
+{"time":"2025-12-02T14:58:02.4152985+04:00","level":"INFO","msg":"custom info","request":{"method":"GET","key1":"value1"}}
+{"time":"2025-12-02T14:58:02.4152985+04:00","level":"DEBUG","msg":"custom debug","request":{"method":"GET","key1":"value1"}}
+{"time":"2025-12-02T14:58:02.4158441+04:00","level":"WARN","msg":"custom warn","request":{"method":"GET","key1":"value1"}}
+{"time":"2025-12-02T14:58:02.4158441+04:00","level":"INFO","msg":"Info Message"}
+{"time":"2025-12-02T14:58:02.4158441+04:00","level":"INFO","msg":"Logged smth inside main func with slog"}
+{"time":"2025-12-02T14:58:02.4158441+04:00","level":"INFO","msg":"Logged smth inside main func with log"}
+{"time":"2025-12-02T14:58:02.4163642+04:00","level":"DEBUG","msg":"Debug message","key1":"value1","key2":"value2"}
+{"time":"2025-12-02T14:58:02.4163642+04:00","level":"INFO","msg":"Smth went wrong"}

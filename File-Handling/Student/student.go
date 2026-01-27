@@ -21,7 +21,6 @@ func SaveToFile(students []Student) {
 	if err != nil {
 		panic(err)
 	}
-	defer file.Close()
 	for _, student := range students {
 		content := fmt.Sprintf("Name:%s\nSurname:%s\nLectures:%s\n\n", student.Name, student.Surname, student.Lectures)
 		_, err := file.WriteString(content)
